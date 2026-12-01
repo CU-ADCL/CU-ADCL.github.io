@@ -31,7 +31,10 @@ Note that you can just paste this into slides.com [here](https://adcl.slides.com
 ---
 
 ## PhD Progress and Challenges
-- Do you think you've made adequate progress on your PhD this year?
+- Big Picture: What is the ultimate goal that drives your work?
+- Do you think you've made adequate progress toward the PhD and toward the goal above this year?
+
+### Optional
 - Any challenges that have made it difficult to progress in your PhD that you would like to discuss with me
 - On a day-to-day basis, what occupies your thoughts about your PhD most? Examples:
     - Mastering specific technical concepts
@@ -47,18 +50,21 @@ Note that you can just paste this into slides.com [here](https://adcl.slides.com
 ## Planning for the next year
 - What projects do you expect to be working on in the Spring, Summer, and Fall?
 - What publications do you expect to submit and when?
+
+### Optional
 - Do you expect to take on any other significant responsibilities? (Make sure to indicate the relative priorities of this and the items above)
-- How do you plan to address any challenges or disappointments you faced in the past year?
 - If you could work on any project at all, what would it be like? (is it hardware/computational/theoretical, etc.) (note: it is probably not possible to do this, but I want to optimize as much as possible)
 
 ---
 
-## Future
+## Future (Optional)
 - What do you plan to do after your PhD?
 
 ---
 
 ## Timeline and Requirements
+
+(For 2026, we have already filled these out, so this is not needed)
 
 **REQUIRED** (These are questions on the department's evaluation form that I will need to fill out and you will need to sign)
 
@@ -70,7 +76,7 @@ Exam" [Defense](https://www.colorado.edu/aerospace/academics/graduates/phd-advis
 
 ---
 
-## Advising relationship
+## Advising relationship (Optional)
 - In what ways are our interactions most/least helpful?
 - Would you like me to do anything differently going forward?
 - Are there specific ways that I can help you push youself to achieve our goals next year?
