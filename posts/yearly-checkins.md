@@ -31,8 +31,8 @@ Note that you can just paste this into slides.com [here](https://adcl.slides.com
 ---
 
 ## PhD Progress and Challenges
-- Big Picture: What is the ultimate goal that drives your PhD work?
-- Do you think you've made adequate progress toward the PhD and toward the goal above this year?
+- Big Picture: What is the ultimate mission or principle that drives your PhD work?
+- In your assessment, have you made adequate progress toward the PhD and toward the mission above this year?
 
 ### Optional
 - Any challenges that have made it difficult to progress in your PhD that you would like to discuss with me
