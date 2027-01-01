@@ -1,4 +1,4 @@
-const version = '20261210211518';
+const version = '20270101161931';
 const cacheName = `static::${version}`;
 
 const buildContentBlob = () => {
